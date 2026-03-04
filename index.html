@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>DevOps CI/CD Demo</title>
+
+<style>
+body{
+    font-family: Arial;
+    text-align:center;
+    background:#f5f5f5;
+}
+
+.container{
+    margin-top:80px;
+}
+
+input{
+    padding:8px;
+    margin:5px;
+}
+
+button{
+    padding:8px 15px;
+}
+
+.success{
+    color:green;
+    font-weight:bold;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>DevOps Pipeline Working Successfully!</h1>
+<h3>HTML App Deployed Using Docker</h3>
+<p>GitHub -> Jenkins -> Docker</p>
+
+<hr width="40%">
+
+<h3>Enter Details</h3>
+
+<input type="text" placeholder="Name"><br>
+<input type="email" placeholder="Email"><br>
+
+<button onclick="msg()">Submit</button>
+
+<p id="success" class="success"></p>
+
+</div>
+
+<script>
+
+function msg(){
+document.getElementById("success").innerHTML="Added Successfully!";
+}
+
+</script>
+
+</body>
+</html>
